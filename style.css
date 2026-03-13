@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.logo{
+    text-align: center;
+    text-decoration: line-through black;
+    margin: 10px;
+}
+.navbar{
+    display: flex;
+    flex-direction: column;
+    border-bottom: solid 3px black;
+}
+.content{
+    margin:10px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.a{
+    display: flex;
+    gap: 20px;
+}
+.icons{
+    display: flex;
+    gap: 10px;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+
+}
+.about-2{
+    width: 400px;
+    
+}
+.about-2 p{
+    margin-top: 10px;
+}
+.care{
+    width: 100%;
+    height: 400px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1j24FzG-3_rUXMeFsYvO8YSHv6jpl9aRmnw&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+.ship{
+    width: 300px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.691);
+    border-radius: 10px;
+    text-align: center;
+}
+.ship h1, p{
+    margin-top: 30px;
+}
+.k-t{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 180px;
+    left: 790px;
+    z-index: 1;
+}
+.k-t h1:nth-child(2){
+    color: aqua;
+}
+.k-m{
+    width: 400px;
+    height: 400px;
+    position: relative;
+    bottom: 0px;
+    left: 900px;
+    background-image: url(https://img.freepik.com/premium-fotograf/png-sevgiliye-verilen-kirmizi-gul-seffaf-arka-plan_53876-1017676.jpg?semt=ais_rp_progressive&w=740&q=80);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 1px solid;
+}
+.k-div{
+    width: 300px;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.149);
+    position: absolute;
+    bottom: -50px;
+    left: 750px;
+    border-radius: 10px;
+    text-align: center;
+}
+.k-imgs{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+
+}
